@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haal Editorial Fashion</title>
+  <link rel="stylesheet" href="cp-1.css">
+</head>
+<body>
+
+  <!-- 🔹 Navigation -->
+  <!-- 🔹 Navigation -->
+<nav class="navbar">
+  <div class="logo">FASHON</div>
+  <ul class="nav-links">
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <lib><a href ="Customer.html"><CUstomer Servies></lib>
+  </ul>
+  <div class="auth-buttons">
+    <a href="login.html"><button class="nav-btn">Log in</button></a>
+    <a href="signup.html"><button class="nav-btn signup">Sign up</button></a>
+  </div>
+</nav>
+
+
+  <!-- 🔹 Hero Section -->
+  <header class="hero">
+    <div class="hero-text">
+      <h1>Taking Fashion<br>to the next level</h1>
+    </div>
+    <div class="hero-image">
+      <img src="phote.jpg" alt="Fashion Editorial">
+    </div>
+  </header>
+
+  <!-- 🔹 Editorial Content -->
+  <main class="editorial">
+    <section class="intro">
+      <p>
+        Welcome to our fashion visual gallery – celebrating boldness, uniqueness, and creativity.
+        Discover stories told through imagery, concepts, and styles.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=500&q=80" alt="">
+        <h3>Modern Vision</h3>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=500&q=80" alt="">
+        <h3>Nature in Style</h3>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1520975918318-6eae3a46c840?auto=format&fit=crop&w=500&q=80" alt="">
+        <h3>Shades of Identity</h3>
+        <img scr ="https://cdn-ilebhee.nitrocdn.com/IuPsZzIuQrAMFwJDhjdETbrhogdZIvWS/assets/images/optimized/rev-af5e677/kamatharjun.com/wp-content/uploads/2025/09/Sai-Pallavi-in-saree-1.jpg" alt="">
+      </div>
+    </section>
+  </main>
+
+  <!-- 🔹 Footer -->
+  <footer>
+    <p>&copy; 2025 Haal Editorial Fashion | Designed for editorial showcase</p>
+  </footer>
+
+  <!-- 🔹 Login / Sign Up Modals -->
+  <div class="modal-overlay" id="modal-overlay" style="display: none;"></div>
+
+  <!-- Login -->
+  <div class="form-container" id="login-form-container" style="display: none;">
+    <div class="close-button">&times;</div>
+    <button class="google-button">
+      <img src="https://img.icons8.com/color/48/000000/google-logo.png" alt="Google">
+      Continue with Google
+    </button>
+    <p class="or-text">or</p>
+    <form>
+      <div class="input-group">
+        <label for="email-login">EMAIL</label>
+        <input type="email" id="email-login" required>
+      </div>
+      <div class="input-group">
+        <label for="password-login">PASSWORD</label>
+        <input type="password" id="password-login" required>
+      </div>
+      <button type="submit" class="login-button">
+        Log in <span class="arrow-icon">&#8594;</span>
+      </button>
+    </form>
+    <div class="links">
+      <a href="#">Use single sign-on</a>
+      <a href="#">Reset password</a>
+      <p>No account? <a href="#" id="show-signup">Create one</a></p>
+    </div>
+  </div>
+
+  <!-- Sign Up -->
+  <div class="form-container" id="signup-form-container" style="display: none;">
+    <div class="close-button">&times;</div>
+    <h2 class="form-title">Join Haal Editorial</h2>
+    <button class="google-button">
+      <img src="https://img.icons8.com/color/48/000000/google-logo.png" alt="Google">
+      Continue with Google
+    </button>
+    <p class="or-text">or</p>
+    <form>
+      <div class="input-group">
+        <label for="email-signup">EMAIL</label>
+        <input type="email" id="email-signup" required>
+      </div>
+      <button type="submit" class="email-continue-button">Continue with email</button>
+    </form>
+    <div class="links">
+      <p>Already have an account? <a href="#" id="show-login">Log in</a></p>
+    </div>
+  </div>
+
+  <!-- Link JS -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,379 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Helvetica Neue', sans-serif; background: #fff; color: #111; }
+
+/* Navbar */
+.navbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px 40px; position: fixed; top: 0; width: 100%;
+  background: rgba(255,255,255,0.9); backdrop-filter: blur(6px);
+  z-index: 10;
+}
+.navbar .logo { font-weight: bold; font-size: 20px; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links li a { text-decoration: none; color: #333; font-size: 15px; }
+.auth-buttons { display: flex; gap: 10px; }
+.nav-btn {
+  padding: 6px 14px; border: 1px solid #000; background: none;
+  cursor: pointer; font-size: 14px;
+}
+.nav-btn.signup { background: #000; color: #fff; }
+
+/* Hero */
+.hero {
+  margin-top: 70px; display: flex; align-items: center; justify-content: space-between;
+  padding: 40px;
+}
+.hero-text h1 {
+  font-size: 3.5rem; line-height: 1.2; color: #111; max-width: 500px;
+}
+.hero-image img { width: 400px; border-radius: 10px; }
+
+/* Editorial */
+.editorial .intro {
+  padding: 40px; text-align: center; font-size: 1.2rem; color: #444;
+}
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px; padding: 40px;
+}
+.card {
+  background: #fafafa; border-radius: 8px; overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.card img { width: 100%; display: block; }
+.card h3 { padding: 15px; font-size: 1.2rem; }
+
+/* Footer */
+footer {
+  text-align: center; padding: 20px; background: #111; color: #fff;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6); z-index: 100;
+}
+
+/* Form Containers */
+.form-container {
+  background: #fff; padding: 30px; border-radius: 12px;
+  width: 360px; max-width: 90%; text-align: center;
+  position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  z-index: 101;
+}
+.close-button { position: absolute; top: 15px; right: 20px; font-size: 24px; cursor: pointer; }
+
+/* Buttons */
+.google-button, .login-button, .email-continue-button {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; padding: 12px; border-radius: 6px;
+  font-size: 15px; margin-bottom: 15px; cursor: pointer;
+}
+.google-button { border: 1px solid #ccc; background: #fff; }
+.google-button img { width: 20px; margin-right: 8px; }
+.login-button, .email-continue-button { background: #000; color: #fff; border: none; }
+.login-button:hover, .email-continue-button:hover { background: #333; }
+
+.input-group { text-align: left; margin-bottom: 15px; }
+.input-group label { font-size: 12px; font-weight: bold; color: #444; margin-bottom: 6px; display: block; }
+.input-group input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; }
+
+.or-text { margin: 15px 0; color: #666; font-size: 13px; text-transform: uppercase; }
+.links { font-size: 13px; margin-top: 10px; }
+.links a { color: #007bff; text-decoration: none; }
+.links a:hover { text-decoration: underline; }
+
+
+
+/* Logo styling */
+.navbar .logo {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff3366; /* Figma-style highlight */
+}
+
+/* Google Button */
+.google-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+.google-button img {
+  width: 20px;
+  margin-right: 8px;
+}
+.google-button:hover {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transform: translateY(-2px);
+}
+
+/* CTA Buttons */
+.cta-button {
+  display: inline-block;
+  padding: 12px 25px;
+  margin-top: 20px;
+  background: linear-gradient(135deg,#ff3366,#ff66cc);
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cta-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+
+
+
+/* Customer Page */
+.customer-page {
+  padding: 60px 40px;
+}
+
+.customer-intro {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.customer-services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.customer-card {
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.customer-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.customer-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.customer-card p {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+.customer-card .btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #000;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.customer-card .btn:hover {
+  background: #333;
+}
+
+
+
+
+
+.form-container {
+  max-width: 400px;
+  margin: 100px auto;
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 30px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+  font-family: 'Times New Roman', serif;
+}
+
+.google-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.google-button img {
+
+
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.login-button {
+  width: 100%;
+  background-color: #00ff7f;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.or-text {
+  margin: 15px 0;
+  font-style: italic;
+  color: #ccc;
+}
+
+
+
+#about {
+  text-align: center;
+  padding: 80px 40px;
+  background: #fff;
+}
+
+#about h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+#about p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #555;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+
+
+
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 100px 40px;
+  background-image: url('https://media.istockphoto.com/id/653003428/photo/fashionable-clothes-in-a-boutique-store-in-london.jpg?s=612x612&w=0&k=20&c=UafU4a4xSbepJow4kvNu0q-LD4hFUoli7q3fvwkp79s='); /* background image */
+  background-size: cover;       /* cover the entire section */
+  background-position: center;  /* center the image */
+  background-repeat: no-repeat;
+  height: 100vh;               /* full viewport height */
+  color: #fff;                 /* text color for contrast */
+}
+
+.hero-text {
+  max-width: 600px;
+  text-align: left;            /* text aligned left */
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 12px 25px;
+  margin-top: 20px;
+  background: linear-gradient(135deg,#ff3366,#ff66cc);
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cta-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.hero-heading {
+  color: #ffffff; /* Elegant white */
+  font-family: 'Playfair Display', serif; /* Premium font */
+  font-size: 3rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.6); /* Adds depth and elegance */
+  line-height: 1.2;
+}
+
+
+
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #111;  /* Dark background for premium look */
+  color: #fff;             /* White text */
+}
+
+.input-group input::placeholder {
+  color: #ccc;             /* Placeholder in light gray */
+}
+
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #111;  /* Dark background for elegance */
+  color: #fff;             /* White text color */
+  font-family: 'Helvetica Neue', sans-serif;  /* Premium look */
+}
+
+.input-group input::placeholder {
+  color: #ccc;             /* Light gray placeholder text */
+}
+
+
+
+
+/* Login modal text color */
+#login-form-container h2,
+#login-form-container p,
+#login-form-container label,
+#login-form-container a {
+    color: #ffffff;  /* White color */
+}
